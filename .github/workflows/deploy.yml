@@ -1,0 +1,47 @@
+# Sends the website to mibrasoftictsolutions.rf.gd after every change.
+# The hosting password is kept in the GitHub secret FTP_PASSWORD, never in this file.
+name: Update website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_PASSWORD: ${{ secrets.FTP_PASSWORD != '' }}
+    steps:
+      - name: Password not added yet
+        if: env.HAS_PASSWORD != 'true'
+        run: echo "::warning::Add the FTP_PASSWORD secret, then run this again."
+
+      - name: Get the website files
+        if: env.HAS_PASSWORD == 'true'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Send the files to the hosting
+        if: env.HAS_PASSWORD == 'true'
+        # v4.3.6, fixed to an exact version because it handles the password
+        uses: SamKirkland/FTP-Deploy-Action@a51268f67f6605236975928ae28b0f7e9971d50a
+        with:
+          server: ftpupload.net
+          username: if0_43782315
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          server-dir: htdocs/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            README.md
