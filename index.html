@@ -11,96 +11,100 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0a1c44;--blue:#1550b8;--orange:#ffa31a;--rust:#a84300;--paper:#f5f7fc;--line:#d9e0ef;--ink:#13213f;--soft:#4c5b7c}
+:root{--navy:#0a1c44;--blue:#1550b8;--orange:#ffa31a;--paper:#f3f6fc;--line:#d5ddec;--ink:#13213f;--soft:#465474;--pad:clamp(20px,4.6vw,96px)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font:400 17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff}
-.w{max-width:1160px;margin:auto;padding:0 24px}
-a{color:inherit}
-header{background:var(--navy);color:#fff}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
-.brand{font-weight:700;letter-spacing:.3px;text-decoration:none;font-size:19px}.brand{display:flex;align-items:center;gap:12px;line-height:1.25}.brand img{border-radius:10px;flex:none}.brand span{color:var(--orange)}
-nav{display:flex;gap:28px;align-items:center}nav a{text-decoration:none;font-weight:500;font-size:16px}
-.btn{display:inline-block;white-space:nowrap;background:var(--orange);color:var(--navy);font-weight:600;text-decoration:none;border-radius:10px;padding:13px 22px}
-.btn:hover{background:#ffb445}
-.btn.ghost{background:none;color:#fff;border:2px solid #6d86bd;padding:11px 20px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.hero{background:var(--navy);color:#fff;padding:52px 0 84px}
-.hero .w{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:center}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.1;font-weight:700;letter-spacing:-1px;text-wrap:balance}
-.hero p{margin:22px 0 30px;font-size:19px;color:#cfdaf2;max-width:33em}
-.acts{display:flex;gap:14px;flex-wrap:wrap}
-.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.pick button{white-space:nowrap;font:500 15px Poppins,sans-serif;background:#14305f;color:#dce6fb;border:0;border-radius:8px;padding:10px 14px;cursor:pointer}
-.pick button[aria-pressed=true]{background:var(--orange);color:var(--navy);font-weight:600}
-.shot{border-radius:14px;overflow:hidden;border:8px solid #22417c;background:#eef2f9}.shot img{display:block;width:100%;height:auto}
-.hero .cap{font-size:15px;margin:12px 0 0}
-section{padding:84px 0}
-section>.w>h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;letter-spacing:-.5px;max-width:20em;text-wrap:balance}
-.lead{margin:14px 0 40px;color:var(--soft);max-width:40em;font-size:18px}
-.sys{display:grid;grid-template-columns:repeat(2,1fr);column-gap:56px}
-.sys div{border-top:1px solid var(--line);padding:22px 0}.sys h3{font-size:20px}.sys p{color:var(--soft)}
-.alt{background:var(--paper)}
-.two{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.two div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}.two h3{font-size:20px;margin-bottom:8px}.two p{color:var(--soft)}
-ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}
-ol li{border-top:4px solid var(--blue);padding-top:18px}ol b{display:block;font-size:19px;margin-bottom:4px}ol span{color:var(--soft)}
-.call{background:var(--orange);color:var(--navy);padding:72px 0}
-.call .w{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-.call h2{max-width:14em!important}.num{font-size:clamp(34px,5vw,54px);font-weight:700;text-decoration:none;white-space:nowrap;letter-spacing:-1px;display:block}
-.call .btn{background:var(--navy);color:#fff;margin-top:10px}
-footer{background:var(--navy);color:#cfdaf2;padding:32px 0;font-size:16px}
-.fl{width:190px;height:auto;background:#fff;border-radius:14px;padding:14px}footer .w{align-items:center;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:860px){nav a:not(.btn){display:none}.hero{padding:28px 0 56px}.hero .w{grid-template-columns:minmax(0,1fr);gap:40px}.sys,.two{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr}section{padding:60px 0}}
-@media(max-width:600px){.shot img{width:178%;max-width:none;margin-left:-33%}}
-@media(max-width:480px){ol{grid-template-columns:1fr}.brand{font-size:16px}header .btn{padding:10px 14px;font-size:15px}.acts .btn{flex:1 1 100%;text-align:center}}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font:400 17px/1.65 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h2{font-size:clamp(30px,3.6vw,54px);line-height:1.12;letter-spacing:-1px;font-weight:700;text-wrap:balance}
+.btn{display:inline-block;white-space:nowrap;background:var(--orange);color:var(--navy);font:600 17px Poppins,sans-serif;text-decoration:none;border:2px solid var(--orange);border-radius:8px;padding:13px 24px;cursor:pointer}
+.btn:hover{background:#ffb445}.btn.line{background:none;color:#fff;border-color:#7f97cc}.btn.line:hover{background:#17305f}
+.top{background:var(--navy);color:#fff;padding:20px var(--pad);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:19px;line-height:1.25}.brand img{border-radius:10px;flex:none}.brand i{font-style:normal;color:var(--orange)}
+nav{display:flex;gap:32px;align-items:center}nav a:not(.btn){text-decoration:none;font-weight:500}nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}nav .btn{padding:10px 20px}
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,4vw,72px);padding:clamp(36px,5vw,84px) 0 0 var(--pad);align-items:start;overflow:hidden}
+h1{font-size:clamp(38px,4.9vw,80px);line-height:1.05;letter-spacing:-2px;font-weight:700;text-wrap:balance}
+.hero p{font-size:clamp(18px,1.4vw,22px);color:#d3ddf3;margin:24px 0 32px;max-width:34em}
+.acts{display:flex;flex-wrap:wrap;gap:14px;padding-bottom:clamp(36px,5vw,84px)}
+.hero .big{align-self:end;border-radius:14px 0 0 0;overflow:hidden}.hero .big img{width:100%}
+.jump{background:var(--orange);color:var(--navy);display:flex;flex-wrap:wrap;gap:4px 34px;padding:18px var(--pad);font-weight:600}.jump a{text-decoration:none;padding:6px 0}.jump a:hover{text-decoration:underline;text-underline-offset:5px}
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:stretch}
+.about .ph{background:#dfe7f6;min-height:420px;position:relative}.about .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.wait{height:100%;min-height:420px;display:flex;align-items:flex-end;padding:28px var(--pad);font-weight:600;font-size:20px;color:var(--soft);border:3px dashed #9fb0d3}
+.about .t{padding:clamp(48px,6vw,104px) var(--pad) clamp(48px,6vw,104px) clamp(24px,5vw,88px)}
+.about .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;margin-top:28px;color:var(--soft)}.about .cols p+p{margin-top:16px}.about b{color:var(--ink)}
+.intro{padding:clamp(56px,6vw,104px) var(--pad) 40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:end;background:var(--paper)}.intro p{font-size:19px;color:var(--soft)}
+.band{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);border-top:1px solid var(--line)}
+.band .txt{padding:clamp(36px,4.4vw,80px) clamp(24px,4vw,72px) clamp(36px,4.4vw,80px) var(--pad);align-self:center}
+.band .scr{background:var(--c);padding:clamp(28px,3.6vw,64px) 0 clamp(28px,3.6vw,64px) clamp(28px,3.6vw,64px);display:flex;align-items:center}.band .scr picture{width:100%}.band .scr img{width:100%;border-radius:10px 0 0 10px;outline:1px solid #ffffff45}
+.band:nth-of-type(even){grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.band:nth-of-type(even) .txt{order:2;padding-left:clamp(24px,4vw,72px);padding-right:var(--pad)}.band:nth-of-type(even) .scr{padding-left:0;padding-right:clamp(28px,3.6vw,64px)}.band:nth-of-type(even) .scr img{border-radius:0 10px 10px 0}
+h3{font-size:19px;color:var(--c);font-weight:600}.say{font-size:clamp(25px,2.4vw,38px);line-height:1.18;letter-spacing:-.5px;font-weight:700;margin:6px 0 14px;text-wrap:balance}
+.band ul{padding:0;list-style:none;margin:20px 0 24px}.band li{border-top:1px solid var(--line);padding:9px 0}
+.ask{color:var(--c);font-weight:600;text-underline-offset:5px}
+.other{background:var(--navy);color:#fff;padding:clamp(56px,6vw,104px) var(--pad)}.other .g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:44px}.other h3{color:var(--orange);font-size:25px;margin-bottom:10px}.other p{color:#d3ddf3}.other ul{padding:0;list-style:none;margin-top:18px}.other li{border-top:1px solid #2b4378;padding:10px 0}
+.how{padding:clamp(56px,6vw,104px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:36px 64px}
+ol{padding:0;list-style:none;counter-reset:s}ol li{counter-increment:s;display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.6fr);gap:0 24px;padding:24px 0;border-top:2px solid var(--ink);align-items:baseline}ol li:before{content:counter(s);font-size:40px;font-weight:700;color:var(--blue);line-height:1}ol b{font-size:23px;line-height:1.3}ol span{color:var(--soft)}
+.qa{background:var(--paper);padding:clamp(56px,6vw,104px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:36px 64px}
+details{border-top:1px solid #b9c5dd;padding:20px 0}summary{font-weight:600;font-size:20px;cursor:pointer}details p{color:var(--soft);margin-top:10px;max-width:42em}
+.talk{background:var(--orange);color:var(--navy);padding:clamp(56px,6vw,104px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:44px 80px}
+.num{font-size:clamp(38px,5vw,78px);font-weight:700;letter-spacing:-2px;text-decoration:none;white-space:nowrap;display:block;line-height:1.1;margin:22px 0 14px}
+.tp{margin-top:32px;width:100%;max-width:560px;aspect-ratio:16/10;object-fit:cover;object-position:50% 25%;border-radius:10px}form{display:grid;gap:18px;align-content:start}label{font-weight:600;display:grid;gap:6px}input,select,textarea{font:400 17px Poppins,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--navy);border-radius:8px;padding:12px 14px;width:100%}form .btn{background:var(--navy);border-color:var(--navy);color:#fff;justify-self:start}form .btn:hover{background:#17305f}
+footer{background:var(--navy);color:#d3ddf3;padding:44px var(--pad);display:grid;grid-template-columns:auto 1fr auto;gap:28px 56px;align-items:center}.fl{width:190px;background:#fff;border-radius:10px;padding:14px}footer div a{display:block;padding:4px 0}
+@media(max-width:1000px){nav a:not(.btn){display:none}.hero,.about,.intro,.band,.band:nth-of-type(even),.how,.qa,.talk{grid-template-columns:minmax(0,1fr)}.hero{padding-right:0}.hero>div:first-child{padding-right:var(--pad)}.hero .big{margin:0}.acts{padding-bottom:8px}.band .txt,.band:nth-of-type(even) .txt{padding:36px var(--pad);order:0}.other .g{grid-template-columns:1fr;gap:36px}.about .t{padding-left:var(--pad)}footer{grid-template-columns:1fr}}
+@media(max-width:700px){.band .scr,.band:nth-of-type(even) .scr{padding:24px var(--pad)}.band .scr img,.band:nth-of-type(even) .scr img{border-radius:10px}.about .cols{grid-template-columns:1fr}.hero .big{border-radius:12px 12px 0 0;margin:0 var(--pad);max-height:470px}.jump{gap:0 24px}ol li{grid-template-columns:46px 1fr}ol span{grid-column:2}.brand{font-size:16px}.top .btn{padding:9px 14px;font-size:15px}.acts .btn{flex:1 1 100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="w">
-<a class="brand" href="#top"><img src="img/logo-mark.webp" width="54" height="54" alt=""><b>MIBRASOFT <span>ICT SOLUTIONS</span></b></a>
-<nav aria-label="Main"><a href="#systems">Systems</a><a href="#services">Websites and IT</a><a href="#how">How we work</a><a class="btn" href="https://wa.me/256786264613">WhatsApp</a></nav>
-</div></header>
-<main id="top">
-<div class="hero"><div class="w">
-<div><h1>Know where your business money goes</h1>
-<p>We build systems for pharmacies, shops, SACCOs, clinics, bars, farms and schools in Uganda. You see your sales, stock and credit on one screen.</p>
-<div class="acts"><a class="btn" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20need%20a%20system%20for%20my%20business.">Ask about a system</a><a class="btn ghost" href="tel:+256786264613">Call 0786 264 613</a></div></div>
-<div><div class="pick" id="pick" role="group" aria-label="Choose your business"></div>
-<figure class="shot"><img id="si" src="img/pharmacy.webp" width="1800" height="930" alt=""></figure>
-<p class="cap">Example screens with sample data. Yours is set up for your business.</p></div>
-</div></div>
-<section id="systems"><div class="w"><h2>A system made for your kind of business</h2><p class="lead">Each one is set up around how you already work.</p>
-<div class="sys">
-<div><h3>Pharmacy</h3><p>Sales, stock, expiry dates, suppliers and credit.</p></div>
-<div><h3>Shop and supermarket</h3><p>Point of sale, receipts, stock and daily reports.</p></div>
-<div><h3>SACCO</h3><p>Member savings, loans, repayments and statements.</p></div>
-<div><h3>Clinic</h3><p>Patient records, lab, drugs and bills.</p></div>
-<div><h3>Bar and restaurant</h3><p>Tables, open tabs, drinks stock and payments.</p></div>
-<div><h3>Poultry and farm</h3><p>Eggs, feed, expenses and sales.</p></div>
-<div><h3>School</h3><p>Students, fees and requisitions.</p></div>
-<div><h3>Something different</h3><p>Tell us how you work and we build the system for it.</p></div>
-</div></div></section>
-<section class="alt" id="services"><div class="w"><h2>Websites, apps and IT support</h2><p class="lead">For the rest of your office, too.</p>
-<div class="two">
-<div><h3>Websites</h3><p>A site that works on every phone, with a button that opens WhatsApp.</p></div>
-<div><h3>Phone and computer apps</h3><p>From your idea to screens your staff can use.</p></div>
-<div><h3>Networking and support</h3><p>Office Wi-Fi, shared printers, receipt printers and computer setup.</p></div>
-</div></div></section>
-<section id="how"><div class="w"><h2>How we work with you</h2>
-<ol><li><b>1. We listen</b><span>You show us how your business runs today.</span></li><li><b>2. We plan</b><span>You see the screens before we build.</span></li><li><b>3. We build and test</b><span>We try it with your own kind of work.</span></li><li><b>4. We train</b><span>Your staff learn to use it.</span></li></ol></div></section>
-<div class="call" id="contact"><div class="w"><section style="padding:0"><div class="w" style="padding:0;display:block"><h2>Tell us what your business needs</h2></div></section>
-<div><a class="num" href="tel:+256786264613">0786 264 613</a><a class="btn" href="https://wa.me/256786264613">Open WhatsApp</a></div></div></div>
+<header class="top"><a class="brand" href="./"><img src="img/logo-mark.webp" width="54" height="54" alt=""><span>MIBRASOFT <i>ICT SOLUTIONS</i></span></a>
+<nav aria-label="Main"><a href="#about">About us</a><a href="#systems">Systems</a><a href="#services">Websites and IT</a><a href="#how">How we work</a><a href="#questions">Questions</a><a class="btn" href="https://wa.me/256786264613">WhatsApp</a></nav></header>
+<main>
+<div class="hero"><div><h1>Know where your business money goes</h1>
+<p>Mibrasoft ICT Solutions builds computer systems, websites and apps for businesses in Uganda. See your sales, stock, credit and expenses without searching through books.</p>
+<div class="acts"><a class="btn" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20need%20a%20system%20for%20my%20business.">Ask about a system</a><a class="btn line" href="tel:+256786264613">Call 0786 264 613</a></div></div>
+<div class="big"><picture><source media="(max-width:700px)" srcset="img/screen-bar-m.webp" width="960" height="1568"><img src="img/screen-bar.webp" width="1920" height="1029" alt="Example bar and restaurant system screen with sample data"></picture></div></div>
+<div class="jump" role="navigation" aria-label="Systems"><a href="#pharmacy">Pharmacy</a><a href="#shop">Shop and supermarket</a><a href="#sacco">SACCO and savings group</a><a href="#clinic">Clinic and medical center</a><a href="#bar">Bar and restaurant</a><a href="#farm">Poultry and farm</a><a href="#school">School</a></div>
+<section class="about" id="about"><div class="ph"><img src="img/team.webp" width="900" height="994" alt="A smiling woman in a black T-shirt holding her hand up to the camera" loading=lazy></div><div class="t"><h2>We build the system around your business</h2>
+<div class="cols"><div><p><b>Mibrasoft ICT Solutions is a Ugandan ICT company.</b> We make systems for pharmacies, shops, supermarkets, SACCOs, clinics, bars, restaurants, farms and schools.</p><p>Many businesses still keep sales in one book, stock in another and credit in somebody's head. Money gets lost between them. We put it all in one place.</p></div>
+<div><p>Before we build, we ask how you sell, who handles the money and what you want to see at the end of the day. A pharmacy needs expiry dates. A bar needs open tabs. A farm needs egg records.</p><p>We also build websites and apps, set up office networks and support the computers your business runs on.</p></div></div></div></section>
+<section id="systems"><div class="intro"><h2>Seven kinds of business, seven different systems</h2><p>These are example screens with sample data. Yours will have your own items, prices, staff and reports.</p></div>
+<article class="band" id="pharmacy" style="--c:#0b6b5c">
+<div class="txt"><h3>Pharmacy</h3><p class="say">Know what expires before it does</p><p>The system watches expiry dates, stock and credit, so you order the right medicine and sell the oldest first.</p><ul><li>Sales with cash, mobile money and credit</li><li>Stock by batch and expiry date</li><li>Supplier invoices and what you still owe</li><li>Customers who owe you, with statements</li><li>Expenses, banking and profit reports</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20Pharmacy%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-pharmacy-m.webp" width="960" height="1326"><img src="img/screen-pharmacy.webp" width="1920" height="900" alt="Example pharmacy system screen with sample data" loading=lazy></picture></div></article><article class="band" id="shop" style="--c:#1550b8">
+<div class="txt"><h3>Shop and supermarket</h3><p class="say">Sell fast and count less</p><p>Your cashier taps the items, takes the money and prints the receipt. Stock goes down by itself.</p><ul><li>Point of sale with printed receipts</li><li>Cash and mobile money on one sale</li><li>Stock counts that show what is missing</li><li>Sales for each cashier</li><li>Daily, monthly and yearly reports</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20Shop%20and%20supermarket%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-shop-m.webp" width="960" height="1497"><img src="img/screen-shop.webp" width="1920" height="900" alt="Example shop and supermarket system screen with sample data" loading=lazy></picture></div></article><article class="band" id="sacco" style="--c:#5a3a92">
+<div class="txt"><h3>SACCO and savings group</h3><p class="say">Show every member their true balance</p><p>Savings, withdrawals and loans sit on one statement that the member can read and check.</p><ul><li>Member records and savings</li><li>Loans, repayments and what is left</li><li>Late payments to follow up</li><li>Statements you can print</li><li>Income and expenses of the group</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20SACCO%20and%20savings%20group%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-sacco-m.webp" width="960" height="1586"><img src="img/screen-sacco.webp" width="1920" height="900" alt="Example sacco and savings group system screen with sample data" loading=lazy></picture></div></article><article class="band" id="clinic" style="--c:#0a6a94">
+<div class="txt"><h3>Clinic and medical center</h3><p class="say">See where each patient is</p><p>Reception, doctor, laboratory, pharmacy and billing work from the same patient record.</p><ul><li>Patient records and past visits</li><li>Lab requests and results</li><li>Medicine given and drug stock</li><li>Bills, payments and balances</li><li>Income and expense reports</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20Clinic%20and%20medical%20center%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-clinic-m.webp" width="960" height="1341"><img src="img/screen-clinic.webp" width="1920" height="981" alt="Example clinic and medical center system screen with sample data" loading=lazy></picture></div></article><article class="band" id="bar" style="--c:#8a3410">
+<div class="txt"><h3>Bar and restaurant</h3><p class="say">No tab goes home unpaid</p><p>See every table, what it has ordered and how much is open before the night ends.</p><ul><li>Tables and open tabs</li><li>Orders for the bar and kitchen</li><li>Drinks stock for each shift</li><li>Sales for each waiter</li><li>Payments and daily closing</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20Bar%20and%20restaurant%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-bar-m.webp" width="960" height="1568"><img src="img/screen-bar.webp" width="1920" height="1029" alt="Example bar and restaurant system screen with sample data" loading=lazy></picture></div></article><article class="band" id="farm" style="--c:#3c6414">
+<div class="txt"><h3>Poultry and farm</h3><p class="say">Follow every egg and every bag</p><p>Record eggs by house, feed used and drugs given, then see which house is doing well.</p><ul><li>Egg collection for each house</li><li>Feed and drugs stores</li><li>Flocks and bird numbers</li><li>Egg sales, paid and on credit</li><li>Expenses and profit</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20Poultry%20and%20farm%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-farm-m.webp" width="960" height="1325"><img src="img/screen-farm.webp" width="1920" height="900" alt="Example poultry and farm system screen with sample data" loading=lazy></picture></div></article><article class="band" id="school" style="--c:#7a1f3d">
+<div class="txt"><h3>School</h3><p class="say">Marks and fees in one place</p><p>The office sees who has paid and teachers enter marks, without passing one book around.</p><ul><li>Student records and classes</li><li>Fees paid and balances</li><li>Marks and class totals</li><li>Requests for money and items, with approval</li><li>Reports for the head teacher</li></ul><a class="ask" href="https://wa.me/256786264613?text=Hello%20Mibrasoft%2C%20I%20want%20a%20School%20system.">Ask about this system</a></div>
+<div class="scr"><picture><source media="(max-width:700px)" srcset="img/screen-school-m.webp" width="960" height="1383"><img src="img/screen-school.webp" width="1920" height="900" alt="Example school system screen with sample data" loading=lazy></picture></div></article></section>
+<section class="other" id="services"><h2>Websites, apps and IT support</h2><div class="g">
+<div><h3>Websites</h3><p>Help customers find you when they search on their phones.</p><ul><li>Pages for your products and services</li><li>Buttons that open a call or WhatsApp</li><li>Works on phones and computers</li></ul></div>
+<div><h3>Phone and computer apps</h3><p>Tell us the problem. We turn it into screens your staff or customers can use.</p><ul><li>Android apps</li><li>Ordering and delivery apps</li><li>Systems for a business we have not listed</li></ul></div>
+<div><h3>Networking and support</h3><p>Get the computers in your office working together.</p><ul><li>Office Wi-Fi and cables</li><li>Shared and receipt printers</li><li>Computer setup and help when something stops working</li></ul></div></div></section>
+<section class="how" id="how"><h2>How we work with you</h2><ol>
+<li><b>We listen</b><span>You show us how the business runs today: the books, the receipts and the reports you wish you had.</span></li>
+<li><b>We plan</b><span>You see pictures of the screens first. You can change them before we build.</span></li>
+<li><b>We build and test</b><span>We try the system with the kind of sales, stock and payments you handle every day.</span></li>
+<li><b>We train</b><span>Each person learns their own part: selling, receiving stock, or reading the reports.</span></li></ol></section>
+<section class="qa" id="questions"><h2>Questions people ask</h2><div>
+<details open><summary>How much does a system cost?</summary><p>It depends on what your business needs and how many people will use it. Tell us about the business on WhatsApp and we will give you a price before any work starts.</p></details>
+<details><summary>Can I control what my staff see?</summary><p>Yes. A cashier can sell without seeing profit, and the owner can see everything.</p></details>
+<details><summary>Can it print receipts and reports?</summary><p>Yes. Receipts can print on a small receipt printer or on A4 paper, and reports can be printed too.</p></details>
+<details><summary>My business is not on the list. Can you still help?</summary><p>Yes. Tell us how you work and we will plan a system for it.</p></details></div></section>
+<section class="talk" id="contact"><div><h2>Tell us what your business needs</h2><a class="num" href="tel:+256786264613">0786 264 613</a><p>Call, or send a WhatsApp message to the same number.</p><img class="tp" src="img/pharmacy-photo.webp" width="609" height="620" alt="A smiling woman in a blue T-shirt standing in a pharmacy" loading=lazy></div>
+<form id="f"><label>Your name<input name="n" autocomplete="name" required></label><label>Your business<select name="b"><option>Pharmacy</option><option>Shop and supermarket</option><option>SACCO and savings group</option><option>Clinic and medical center</option><option>Bar and restaurant</option><option>Poultry and farm</option><option>School</option><option>Website</option><option>App</option><option>Networking or IT support</option><option>Something else</option></select></label><label>What do you need?<textarea name="m" rows="3" required></textarea></label><button class="btn">Send on WhatsApp</button></form></section>
 </main>
-<footer><div class="w"><img class="fl" src="img/logo-full.webp" width="569" height="486" alt="Mibrasoft ICT Solutions: Innovative Solutions for a Smarter Tomorrow"><span>Mibrasoft ICT Solutions, Uganda</span><a href="https://www.tiktok.com/@mibrasoft">TikTok @mibrasoft</a></div></footer>
+<footer><img class="fl" src="img/logo-full.webp" width="569" height="486" alt="Mibrasoft ICT Solutions: Innovative Solutions for a Smarter Tomorrow"><div>Mibrasoft ICT Solutions, Uganda<br>Business systems, websites, apps and IT support</div><div><a href="tel:+256786264613">0786 264 613</a><a href="https://wa.me/256786264613">WhatsApp</a><a href="https://www.tiktok.com/@mibrasoft">TikTok @mibrasoft</a></div></footer>
 <script>
-const names={pharmacy:'Pharmacy',shop:'Shop',sacco:'SACCO',clinic:'Clinic',bar:'Bar',farm:'Farm',school:'School'};
-const pick=document.getElementById('pick'),pic=document.getElementById('si');
-function show(k){pic.src='img/'+k+'.webp';pic.alt='Example '+names[k]+' system screen with sample data';
-[...pick.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
-Object.keys(names).forEach(k=>{const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=names[k];b.onclick=()=>show(k);pick.append(b);new Image().src='img/'+k+'.webp'});
-show('pharmacy');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);
+location.href='https://wa.me/256786264613?text='+encodeURIComponent('Hello Mibrasoft, my name is '+d.get('n')+'. I need: '+d.get('b')+'. '+d.get('m'))});
 </script>
 </body>
 </html>
