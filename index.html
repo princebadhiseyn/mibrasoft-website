@@ -6,6 +6,7 @@
 <title>Mibrasoft ICT Solutions | Business systems, websites and apps in Uganda</title>
 <meta name="description" content="Mibrasoft ICT Solutions builds pharmacy, shop, SACCO, clinic, bar, farm and school systems, websites and apps in Uganda. Call or WhatsApp 0786 264 613.">
 <meta name="theme-color" content="#0a1c44">
+<link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,7 +19,7 @@ body{font:400 17px/1.6 Poppins,system-ui,sans-serif;color:var(--ink);background:
 a{color:inherit}
 header{background:var(--navy);color:#fff}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
-.brand{font-weight:700;letter-spacing:.3px;text-decoration:none;font-size:19px}.brand span{color:var(--orange)}
+.brand{font-weight:700;letter-spacing:.3px;text-decoration:none;font-size:19px}.brand{display:flex;align-items:center;gap:12px;line-height:1.25}.brand img{border-radius:10px;flex:none}.brand span{color:var(--orange)}
 nav{display:flex;gap:28px;align-items:center}nav a{text-decoration:none;font-weight:500;font-size:16px}
 .btn{display:inline-block;white-space:nowrap;background:var(--orange);color:var(--navy);font-weight:600;text-decoration:none;border-radius:10px;padding:13px 22px}
 .btn:hover{background:#ffb445}
@@ -49,7 +50,7 @@ ol li{border-top:4px solid var(--blue);padding-top:18px}ol b{display:block;font-
 .call h2{max-width:14em!important}.num{font-size:clamp(34px,5vw,54px);font-weight:700;text-decoration:none;white-space:nowrap;letter-spacing:-1px;display:block}
 .call .btn{background:var(--navy);color:#fff;margin-top:10px}
 footer{background:var(--navy);color:#cfdaf2;padding:32px 0;font-size:16px}
-footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fl{width:190px;height:auto;background:#fff;border-radius:14px;padding:14px}footer .w{align-items:center;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:860px){nav a:not(.btn){display:none}.hero{padding:28px 0 56px}.hero .w{grid-template-columns:minmax(0,1fr);gap:40px}.sys,.two{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr}section{padding:60px 0}}
 @media(max-width:600px){.shot img{width:178%;max-width:none;margin-left:-33%}}
 @media(max-width:480px){ol{grid-template-columns:1fr}.brand{font-size:16px}header .btn{padding:10px 14px;font-size:15px}.acts .btn{flex:1 1 100%;text-align:center}}
@@ -58,7 +59,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 <header><div class="w">
-<a class="brand" href="#top">MIBRASOFT <span>ICT SOLUTIONS</span></a>
+<a class="brand" href="#top"><img src="img/logo-mark.webp" width="54" height="54" alt=""><b>MIBRASOFT <span>ICT SOLUTIONS</span></b></a>
 <nav aria-label="Main"><a href="#systems">Systems</a><a href="#services">Websites and IT</a><a href="#how">How we work</a><a class="btn" href="https://wa.me/256786264613">WhatsApp</a></nav>
 </div></header>
 <main id="top">
@@ -92,7 +93,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="call" id="contact"><div class="w"><section style="padding:0"><div class="w" style="padding:0;display:block"><h2>Tell us what your business needs</h2></div></section>
 <div><a class="num" href="tel:+256786264613">0786 264 613</a><a class="btn" href="https://wa.me/256786264613">Open WhatsApp</a></div></div></div>
 </main>
-<footer><div class="w"><span>Mibrasoft ICT Solutions, Uganda</span><a href="https://www.tiktok.com/@mibrasoft">TikTok @mibrasoft</a></div></footer>
+<footer><div class="w"><img class="fl" src="img/logo-full.webp" width="569" height="486" alt="Mibrasoft ICT Solutions: Innovative Solutions for a Smarter Tomorrow"><span>Mibrasoft ICT Solutions, Uganda</span><a href="https://www.tiktok.com/@mibrasoft">TikTok @mibrasoft</a></div></footer>
 <script>
 const names={pharmacy:'Pharmacy',shop:'Shop',sacco:'SACCO',clinic:'Clinic',bar:'Bar',farm:'Farm',school:'School'};
 const pick=document.getElementById('pick'),pic=document.getElementById('si');
